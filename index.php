@@ -51,9 +51,9 @@
     <h2>What is WAMP?</h2>
     <p>WAMP is a local development stack specifically designed for Windows. It includes:</p>
     <ul>
-        <li>Apache – the web server</li>
-        <li>MySQL/MariaDB – the database</li>
-        <li>PHP – the server-side scripting language</li>
+        <li>Apache - the web server</li>
+        <li>MySQL/MariaDB - the database</li>
+        <li>PHP - the server-side scripting language</li>
     </ul>
     <p>It allows developers to test PHP applications locally before deploying them to a live servers.</p>
 
@@ -79,7 +79,7 @@
         </tr>
         <tr>
             <td>Extra Tools</td>
-            <td>Minimal – Minimal, focused stack</td>
+            <td>Minimal - Minimal, focused stack</td>
             <td>Includes Perl, FileZilla, Tomcat, etc.</td>
             <td>Basic or Pro version with extras</td>
         </tr>
